@@ -40,22 +40,22 @@
     {
       "url": "https://public.1rpc.io/eth",
       "supportsIpv6": true,
-      "is_archive": false,
+      "is_archive": true,
       "supports_forking": true,
       "is_fast_fork_capable": false
     },
     {
       "url": "https://rpc.mevblocker.io",
       "supportsIpv6": true,
-      "is_archive": true,
+      "is_archive": false,
       "supports_forking": true,
       "is_fast_fork_capable": true
     },
     {
       "url": "https://rpc.flashbots.net",
       "supportsIpv6": false,
-      "is_archive": true,
-      "supports_forking": true,
+      "is_archive": false,
+      "supports_forking": false,
       "is_fast_fork_capable": false
     },
     {
@@ -92,13 +92,6 @@
       "is_archive": true,
       "supports_forking": true,
       "is_fast_fork_capable": false
-    },
-    {
-      "url": "https://eth-mainnet.public.blastapi.io",
-      "supportsIpv6": true,
-      "is_archive": true,
-      "supports_forking": true,
-      "is_fast_fork_capable": true
     },
     {
       "url": "https://ethereum-public.nodies.app",
@@ -189,7 +182,7 @@
       "supportsIpv6": false,
       "is_archive": true,
       "supports_forking": true,
-      "is_fast_fork_capable": false
+      "is_fast_fork_capable": true
     },
     {
       "url": "https://rpc.fullsend.to",
@@ -206,10 +199,24 @@
       "is_fast_fork_capable": false
     },
     {
+      "url": "https://rpc.swiftnodes.io/rpc/eth",
+      "supportsIpv6": false,
+      "is_archive": false,
+      "supports_forking": true,
+      "is_fast_fork_capable": false
+    },
+    {
       "url": "https://rpc-eth.blockmachine.io",
       "supportsIpv6": true,
       "is_archive": false,
       "supports_forking": false,
+      "is_fast_fork_capable": false
+    },
+    {
+      "url": "https://rpc.driftguard.live/eth",
+      "supportsIpv6": true,
+      "is_archive": true,
+      "supports_forking": true,
       "is_fast_fork_capable": false
     },
     {
@@ -259,7 +266,7 @@
       "supportsIpv6": true,
       "is_archive": true,
       "supports_forking": true,
-      "is_fast_fork_capable": true
+      "is_fast_fork_capable": false
     },
     {
       "url": "https://ethereum-rpc.blockreq.com/v1/rpc/public",
@@ -267,13 +274,6 @@
       "is_archive": false,
       "supports_forking": false,
       "is_fast_fork_capable": false
-    },
-    {
-      "url": "https://1.rpc.thirdweb.com",
-      "supportsIpv6": true,
-      "is_archive": true,
-      "supports_forking": true,
-      "is_fast_fork_capable": true
     }
   ]
 }
