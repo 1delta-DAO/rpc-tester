@@ -17,13 +17,6 @@
       "is_fast_fork_capable": false
     },
     {
-      "url": "https://lb.routeme.sh/rpc/evm/1",
-      "supportsIpv6": true,
-      "is_archive": false,
-      "supports_forking": false,
-      "is_fast_fork_capable": false
-    },
-    {
       "url": "https://one.valve.city/rpc/vk_demo/evm/1",
       "supportsIpv6": true,
       "is_archive": true,
@@ -48,7 +41,7 @@
       "url": "https://public.1rpc.io/eth",
       "supportsIpv6": true,
       "is_archive": true,
-      "supports_forking": true,
+      "supports_forking": false,
       "is_fast_fork_capable": false
     },
     {
@@ -61,8 +54,8 @@
     {
       "url": "https://rpc.flashbots.net",
       "supportsIpv6": false,
-      "is_archive": true,
-      "supports_forking": true,
+      "is_archive": false,
+      "supports_forking": false,
       "is_fast_fork_capable": false
     },
     {
@@ -94,11 +87,18 @@
       "is_fast_fork_capable": false
     },
     {
-      "url": "https://eth-mainnet.public.blastapi.io",
+      "url": "https://cloudflare-eth.com",
       "supportsIpv6": true,
       "is_archive": true,
       "supports_forking": true,
-      "is_fast_fork_capable": true
+      "is_fast_fork_capable": false
+    },
+    {
+      "url": "https://eth-mainnet.public.blastapi.io",
+      "supportsIpv6": true,
+      "is_archive": true,
+      "supports_forking": false,
+      "is_fast_fork_capable": false
     },
     {
       "url": "https://ethereum-public.nodies.app",
@@ -122,6 +122,13 @@
       "is_fast_fork_capable": false
     },
     {
+      "url": "https://eth.drpc.org",
+      "supportsIpv6": true,
+      "is_archive": true,
+      "supports_forking": true,
+      "is_fast_fork_capable": false
+    },
+    {
       "url": "https://mainnet.gateway.tenderly.co",
       "supportsIpv6": false,
       "is_archive": true,
@@ -138,8 +145,8 @@
     {
       "url": "https://api.zan.top/eth-mainnet",
       "supportsIpv6": false,
-      "is_archive": true,
-      "supports_forking": false,
+      "is_archive": false,
+      "supports_forking": true,
       "is_fast_fork_capable": true
     },
     {
@@ -172,6 +179,13 @@
     },
     {
       "url": "https://eth.blockrazor.xyz/maxbackrun",
+      "supportsIpv6": true,
+      "is_archive": false,
+      "supports_forking": false,
+      "is_fast_fork_capable": false
+    },
+    {
+      "url": "https://ethereum-json-rpc.stakely.io",
       "supportsIpv6": true,
       "is_archive": false,
       "supports_forking": false,
@@ -236,14 +250,14 @@
     {
       "url": "https://rpc.flashbots.net/fast",
       "supportsIpv6": false,
-      "is_archive": true,
-      "supports_forking": false,
+      "is_archive": false,
+      "supports_forking": true,
       "is_fast_fork_capable": false
     },
     {
       "url": "https://rpc.mevblocker.io/fast",
       "supportsIpv6": true,
-      "is_archive": false,
+      "is_archive": true,
       "supports_forking": true,
       "is_fast_fork_capable": true
     },
@@ -251,7 +265,7 @@
       "url": "https://rpc.mevblocker.io/noreverts",
       "supportsIpv6": true,
       "is_archive": true,
-      "supports_forking": true,
+      "supports_forking": false,
       "is_fast_fork_capable": true
     },
     {
@@ -267,6 +281,13 @@
       "is_archive": false,
       "supports_forking": false,
       "is_fast_fork_capable": false
+    },
+    {
+      "url": "https://1.rpc.thirdweb.com",
+      "supportsIpv6": true,
+      "is_archive": true,
+      "supports_forking": true,
+      "is_fast_fork_capable": true
     }
   ]
 }
