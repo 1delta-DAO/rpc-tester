@@ -3,13 +3,6 @@
   "chainId": 137,
   "rpcs": [
     {
-      "url": "https://xrpc.cl/polygon",
-      "supportsIpv6": true,
-      "is_archive": true,
-      "supports_forking": true,
-      "is_fast_fork_capable": false
-    },
-    {
       "url": "https://rpc.nodeflare.app/polygon/public",
       "supportsIpv6": true,
       "is_archive": false,
@@ -26,8 +19,8 @@
     {
       "url": "https://public.1rpc.io/matic",
       "supportsIpv6": true,
-      "is_archive": true,
-      "supports_forking": true,
+      "is_archive": false,
+      "supports_forking": false,
       "is_fast_fork_capable": false
     },
     {
@@ -119,6 +112,13 @@
       "supportsIpv6": true,
       "is_archive": false,
       "supports_forking": false,
+      "is_fast_fork_capable": false
+    },
+    {
+      "url": "https://137.rpc.thirdweb.com",
+      "supportsIpv6": true,
+      "is_archive": true,
+      "supports_forking": true,
       "is_fast_fork_capable": false
     }
   ]
